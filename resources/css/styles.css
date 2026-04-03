@@ -1,5 +1,18 @@
 :root {
   --main-white: rgb(236, 220, 220);
+  --bg-gradient: linear-gradient(180deg, rgba(101, 57, 110, 1) 31%, rgba(201, 81, 81, 1) 81%, rgba(252, 176, 69, 1) 100%);
+  --navbar-bg: rgb(43, 43, 126);
+  --accent-color: orangered;
+  --text-color: rgb(236, 220, 220);
+  --welcome-gradient: linear-gradient(180deg, rgba(43, 43, 126, 1) 30%, rgba(101, 57, 110, 1) 70%);
+}
+
+body.light-mode {
+  --bg-gradient: linear-gradient(180deg, #f0f0f0 31%, #e0e0e0 81%, #ffffff 100%);
+  --navbar-bg: #2b2b2b;
+  --accent-color: rgb(101, 57, 110);
+  --text-color: #1a1a1a;
+  --welcome-gradient: linear-gradient(180deg, #2b2b2b 30%, #444444 70%);
 }
 
 @media screen and (min-width: 768px) {
@@ -40,7 +53,7 @@ body {
   /* 18px */
   font-weight: 400;
   line-height: 1.4;
-  background: linear-gradient(180deg,rgba(101, 57, 110, 1) 31%, rgba(201, 81, 81, 1) 81%, rgba(252, 176, 69, 1) 100%);
+  background: var(--bg-gradient);
   } 
 
 
@@ -51,7 +64,7 @@ nav,.navbar {
   justify-content: flex-end;
   top: 0;
   left: 0;
-  background-color: rgb(43, 43, 126);
+  background-color: var(--navbar-bg);
 }
 
 .nav-list {
@@ -71,6 +84,18 @@ a {
   color: var(--main-white);
 }
 
+#theme-toggle {
+  color: var(--main-white);
+  display: block;
+  background-color: var(--navbar-bg);
+  padding: 2rem;
+  border: none;
+  cursor: pointer;
+  font-family: Tomorrow, sans-serif;
+  font-size: 1.8rem;
+}
+
+
 #welcome-section {
   display: flex;
   flex-direction: column;
@@ -78,7 +103,7 @@ a {
   align-items: center;
   width: 100%;
   height: 100vh;
-  background: linear-gradient(180deg,rgba(43, 43, 126, 1) 30%, rgba(101, 57, 110, 1) 70%);
+  background: var(--welcome-gradient);
   color: var(--main-white);
 }
 
@@ -145,11 +170,11 @@ img {
 
 .project:hover {
   
-  background: rgb(43, 43, 126);
+  background: var(--navbar-bg);
 }
 
 .code {
-  color: orangered;
+  color: var(--accent-color);
 }
 
 .contact {
@@ -164,7 +189,7 @@ img {
 
 .social-icons a {
   font-size: 4.5rem;
-  color: orangered;
+  color: var(--accent-color);
   margin: 1em;
 }
 
