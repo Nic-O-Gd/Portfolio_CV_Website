@@ -107,6 +107,14 @@ a {
   color: var(--main-white);
 }
 
+.profile-photo {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+}
+
 h1 {
   font-size: 5rem;
   color: var(--main-white);
